@@ -133,6 +133,7 @@ class SessionsInstaller:
         print(color("Creating directory structure...", Colors.CYAN))
         
         dirs = [
+            ".claude",
             ".claude/hooks",
             ".claude/state", 
             ".claude/agents",

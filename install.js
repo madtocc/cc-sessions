@@ -165,10 +165,12 @@ async function createDirectories() {
   console.log(color('Creating directory structure...', colors.cyan));
   
   const dirs = [
+    '.claude',
     '.claude/hooks',
     '.claude/state',
     '.claude/agents',
     '.claude/commands',
+    'sessions/tasks',
     'sessions/tasks/done',
     'sessions/protocols',
     'sessions/knowledge'

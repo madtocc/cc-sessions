@@ -67,10 +67,12 @@ fi
 
 # Create necessary directories
 echo "Creating directory structure..."
+mkdir -p "$PROJECT_ROOT/.claude"
 mkdir -p "$PROJECT_ROOT/.claude/hooks"
 mkdir -p "$PROJECT_ROOT/.claude/state"
 mkdir -p "$PROJECT_ROOT/.claude/agents"
 mkdir -p "$PROJECT_ROOT/.claude/commands"
+mkdir -p "$PROJECT_ROOT/sessions/tasks"
 mkdir -p "$PROJECT_ROOT/sessions/tasks/done"
 mkdir -p "$PROJECT_ROOT/sessions/protocols"
 
